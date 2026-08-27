@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz para Mephi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <main class="quiz-container">
+        <section id="pantalla-bienvenida">
+            <h2>¿Estás listo Mephi para hacer este quiz que hice para tiii?</h2>
+            <p class="texto-bienvenida-extra">Estaba aburrida y se me ocurrio hacer un test de personalidad con personajes que te gustan, sinceramente no tiene mucho sentido pero lo hice para que te diviertas y para ver que resultado te sale xddd. La IA me ayudo un poco asi que hay textos que tienen una redaccion muy equisde</p>
+            <div class="botones-bienvenida">
+                <button onclick="empezarQuiz()">Estoy listo</button>
+                <button onclick="mostrarRechazo()">Nou</button>
+            </div>
+        </section>
+
+        <section id="pantalla-rechazo" class="oculto">
+            <div class="contenedor-gif-pixel">
+                <img src="img/icon_1.gif" alt="Pixel Art" class="gif-pixel-art">
+            </div>
+            <h2>Si lo estas! </h2>
+            <button onclick="regresarBienvenida()">Volver atrás</button>
+        </section>
+
+        <section id="pantalla-quiz" class="oculto">
+            <div id="indicador-progreso" class="progreso"></div>
+            
+            <div id="pregunta-box"></div>
+
+            <button id="btn-retroceder" onclick="regresarPregunta()">⬅ Volver</button>
+        </section>
+
+        <section id="resultado" class="oculto">
+            <h2>¡Resultado final!</h2>
+        
+            <div class="imagenes-resultado">
+                <img id="imagen-resultado-1" src="" alt="Resultado 1" class="img-res">
+                <img id="imagen-resultado-2" src="" alt="Resultado 2" class="img-res">
+            </div>
+
+            <p id="texto-resultado"></p>
+            
+            <div class="nota-resultado">
+                <p id="texto-extra"></p>
+                <p id="texto-nota"></p>
+            </div>
+
+            <div class="botones-resultado">
+                <button onclick="mostrarPantallaMusica()" class="btn-video">🎵 Escuchar música</button>
+                <button onclick="reiniciarQuiz()" class="btn-reiniciar">Reiniciar Quiz</button>
+            </div>
+        </section>
+
+        <section id="pantalla-musica-vista" class="oculto">
+          <h2>🎵 Disfruta la música 🎵</h2>
+
+        <div class="contenedor-multimedia-grande">
+        <!-- GIF izquierdo -->
+        <img src="img/resultado1.gif" class="gif-pixel-grande" alt="Pixel art decorativo">
+        
+        <!-- Video local en MP4 -->
+        <div class="marco-video-grande">
+         <video id="mi-video-local" src="video/musica.mp4" autoplay loop controls></video>
+        </div>
+        
+        <!-- GIF derecho -->
+        <img src="img/resultado4.gif" class="gif-pixel-grande" alt="Pixel art decorativo">
+       </div>
+
+        <button onclick="reiniciarQuiz()" class="btn-reiniciar" style="margin-top: 20px;">Reiniciar Quiz</button>
+</section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
